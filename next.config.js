@@ -1,7 +1,7 @@
 module.exports = {
   reactStrictMode: true,
   env: {
-    server: "http://localhost:5000",
+    server: process.env.NEXT_PUBLIC_API_URL,
   },
   images: {
     domains: ["localhost"],
